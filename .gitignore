@@ -1,0 +1,38 @@
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+*.iml
+
+# Build
+target/
+build/
+.gradle/
+*.class
+*.jar
+*.war
+*.ear
+
+# Dependencies
+node_modules/
+.m2/
+
+# Database
+data/
+*.db
+*.h2.db
+
+# Environment
+.env
+.env.local
+
+# Logs
+logs/
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
